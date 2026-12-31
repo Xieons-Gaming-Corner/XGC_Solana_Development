@@ -1,6 +1,56 @@
 <!doctype html>
 <html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#090d18"><title>XGC | Devnet Token Lab</title><style>
-:root{color-scheme:dark;font-family:Inter,ui-sans-serif,system-ui,sans-serif;color:#edf2ff;background:#090d18;font-synthesis:none}*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at top right,#30225488,transparent 55%),radial-gradient(ellipse at left,#123f4933,transparent 65%),#090d18;min-height:100vh}main{max-width:1080px;margin:auto;padding:36px 22px 50px}header{padding:24px 0 30px;position:relative}h1{font-size:clamp(38px,7vw,68px);letter-spacing:-.055em;line-height:1.04;margin:22px 0 14px}h2{font-size:19px;margin:0 0 20px;letter-spacing:-.02em}p{line-height:1.65;color:#b8c5dd}a{color:#8ce8de;text-underline-offset:4px}a:hover{color:white}.badge{display:inline-block;font-size:11px;letter-spacing:.13em;font-weight:800;border:1px solid #477f7866;border-radius:30px;padding:9px 13px;background:#13332f;color:#96f4d8}.brand{color:#ae98ff}.notice{border-left:3px solid #f4c76d;background:#30281966;color:#eed5a5;padding:16px 20px;border-radius:0 12px 12px 0;margin-bottom:24px;font-size:13px;line-height:1.7}.card{background:linear-gradient(145deg,#172139,#101727);border:1px solid #354362;border-radius:20px;padding:26px;margin:0 0 22px;box-shadow:0 12px 40px #0002}.grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}.grid .card{min-width:0}.number{font-size:clamp(28px,4vw,42px);font-weight:800;letter-spacing:-.04em;color:#a6f1dc;margin:12px 0 24px}.buttons{display:flex;flex-wrap:wrap;gap:10px}button{font:inherit;font-weight:700;font-size:14px;cursor:pointer;background:linear-gradient(110deg,#b6a1ff,#83e7d4);border:0;border-radius:11px;padding:13px 18px;color:#0c1323;transition:filter .15s,transform .15s}button:hover:not(:disabled){filter:brightness(1.12);transform:translateY(-1px)}button:disabled{opacity:.42;cursor:not-allowed}#disconnect,#refresh{background:#26334c;color:#e0e9fa;border:1px solid #475775}#buy{width:100%;margin-top:12px;padding:16px}#wallet{font-family:ui-monospace,monospace;overflow-wrap:anywhere;padding:12px 14px;background:#080e1a;border-radius:10px;font-size:13px}label{display:block;color:#cad5e9;font-size:13px;margin:0 0 9px}input{display:block;width:100%;background:#090f1d;color:white;border:1px solid #516180;padding:15px;font:inherit;font-size:22px;border-radius:11px}input:focus{outline:2px solid #ab98ff;outline-offset:3px}input:disabled{opacity:.5}.muted,footer{font-size:12px;color:#a1aec5;line-height:1.8}#cost{color:#c3b4ff;font-size:20px}#status{padding:14px;border:1px solid #40516d;border-radius:10px;background:#0a1220;color:#d6e5ff;overflow-wrap:anywhere}pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:12px;line-height:1.8;max-height:230px;overflow:auto;color:#a6bbd7}.address{display:grid;gap:7px;padding:14px 0;border-bottom:1px solid #354362;font-size:12px}.address span{color:#b4c1d9}.address a,#transactions a{font-family:ui-monospace,monospace;overflow-wrap:anywhere;font-size:12px}footer{padding:0 4px}section[hidden]{display:none!important}button:focus-visible,a:focus-visible{outline:2px solid #a6f1dc;outline-offset:4px}@media(max-width:680px){main{padding:20px 14px}.grid{grid-template-columns:1fr;gap:0}.card{padding:21px;border-radius:15px}.buttons button{flex:1}header{padding-top:10px}}
+:root{color-scheme:dark;font-family:Inter,ui-sans-serif,system-ui,sans-serif;color:#f2f7ff;background:#050816;font-synthesis:none;--neon:#39ff88;--cyan:#00e5ff;--pink:#ff2fb3;--violet:#8b5cff;--card:#0b1226cc;--line:#2a3f6b}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background:
+ radial-gradient(900px 500px at 85% -5%,#ff2fb333,transparent 60%),
+ radial-gradient(900px 600px at 0% 0%,#00e5ff2b,transparent 55%),
+ radial-gradient(700px 500px at 50% 110%,#39ff8822,transparent 60%),
+ linear-gradient(#ffffff08 1px,transparent 1px),linear-gradient(90deg,#ffffff08 1px,transparent 1px),#050816;
+ background-size:auto,auto,auto,44px 44px,44px 44px,auto}
+main{max-width:1120px;margin:auto;padding:40px 22px 56px}
+header{padding:28px 0 34px;position:relative}
+header::after{content:"";display:block;height:3px;margin-top:28px;border-radius:99px;background:linear-gradient(90deg,var(--neon),var(--cyan),var(--pink),transparent);box-shadow:0 0 18px #00e5ff88}
+h1{font-size:clamp(42px,7.5vw,76px);letter-spacing:-.055em;line-height:.98;margin:24px 0 16px;text-shadow:0 0 32px #00e5ff33}
+h2{font-size:20px;margin:0 0 20px;letter-spacing:-.02em}
+h2::before{content:"▸ ";color:var(--neon);text-shadow:0 0 12px var(--neon)}
+p{line-height:1.65;color:#c3d2ee}
+a{color:var(--cyan);text-underline-offset:4px;font-weight:700}
+a:hover{color:#fff;text-shadow:0 0 12px var(--cyan)}
+.badge{display:inline-block;font-size:11px;letter-spacing:.16em;font-weight:900;border:1px solid #39ff8877;border-radius:30px;padding:9px 14px;background:#06281acc;color:#8dffc0;box-shadow:0 0 18px #39ff8833,inset 0 0 12px #39ff8822}
+.brand{background:linear-gradient(92deg,var(--neon),var(--cyan) 45%,var(--pink));-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 0 14px #ff2fb355)}
+.notice{border:1px solid #f4c76d66;border-left:4px solid #f4c76d;background:linear-gradient(90deg,#3a2a0dcc,#1c160bcc);color:#ffe1a3;padding:16px 20px;border-radius:14px;margin-bottom:24px;font-size:13px;line-height:1.7;box-shadow:0 10px 30px #0006}
+.card{background:linear-gradient(150deg,#111c3add,#080f24e6);border:1px solid var(--line);border-radius:22px;padding:28px;margin:0 0 22px;box-shadow:0 18px 50px #0008,inset 0 1px 0 #ffffff14;backdrop-filter:blur(8px);position:relative;overflow:hidden}
+.card::before{content:"";position:absolute;inset:0 0 auto;height:2px;background:linear-gradient(90deg,transparent,var(--cyan),var(--pink),transparent);opacity:.75}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.grid .card{min-width:0}
+.number{font-size:clamp(32px,4.5vw,48px);font-weight:900;letter-spacing:-.04em;color:#8dffc0;margin:12px 0 24px;text-shadow:0 0 22px #39ff8866}
+.buttons{display:flex;flex-wrap:wrap;gap:10px}
+button{font:inherit;font-weight:800;font-size:14px;cursor:pointer;background:linear-gradient(110deg,var(--neon),var(--cyan));border:0;border-radius:13px;padding:14px 20px;color:#04120d;transition:filter .15s,transform .15s,box-shadow .15s;box-shadow:0 8px 24px #00e5ff33}
+button:hover:not(:disabled){filter:brightness(1.12);transform:translateY(-2px);box-shadow:0 12px 30px #39ff8855}
+button:active:not(:disabled){transform:translateY(0)}
+button:disabled{opacity:.38;cursor:not-allowed;box-shadow:none}
+#disconnect,#refresh{background:#16233f;color:#e6f0ff;border:1px solid #3c5484;box-shadow:none}
+#disconnect:hover:not(:disabled),#refresh:hover:not(:disabled){border-color:var(--pink);box-shadow:0 0 18px #ff2fb344}
+#buy{width:100%;margin-top:14px;padding:17px;background:linear-gradient(110deg,var(--cyan),var(--violet),var(--pink));color:white;text-shadow:0 1px 8px #0008}
+#wallet{font-family:ui-monospace,monospace;overflow-wrap:anywhere;padding:14px 16px;background:#040918;border:1px solid #24365e;border-radius:12px;font-size:13px;color:#bfffe0}
+label{display:block;color:#d7e4ff;font-size:13px;font-weight:700;margin:0 0 9px}
+input{display:block;width:100%;background:#040918;color:white;border:1px solid #3c5484;padding:16px;font:inherit;font-size:24px;font-weight:800;border-radius:13px}
+input:focus{outline:2px solid var(--pink);outline-offset:3px;box-shadow:0 0 20px #ff2fb344}
+input:disabled{opacity:.5}
+.muted,footer{font-size:12px;color:#9fb0cf;line-height:1.8}
+#cost{color:#ff9ede;font-size:22px;text-shadow:0 0 16px #ff2fb355}
+#status{padding:15px;border:1px solid #2c4470;border-radius:12px;background:#050d20;color:#d9f6ff;overflow-wrap:anywhere}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:12px;line-height:1.8;max-height:230px;overflow:auto;color:#a9c6e8}
+.address{display:grid;gap:7px;padding:14px 0;border-bottom:1px solid #24365e;font-size:12px}
+.address span{color:#c0cfee;font-weight:700}
+.address a,#transactions a{font-family:ui-monospace,monospace;overflow-wrap:anywhere;font-size:12px}
+footer{padding:8px 4px;text-align:center}
+section[hidden]{display:none!important}
+button:focus-visible,a:focus-visible{outline:2px solid var(--neon);outline-offset:4px}
+::selection{background:#ff2fb3;color:white}
+@media(max-width:680px){main{padding:20px 14px 40px}.grid{grid-template-columns:1fr;gap:0}.card{padding:22px;border-radius:17px}.buttons button{flex:1 1 100%}header{padding-top:12px}h1{font-size:46px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style></head><body><main>
 <header><span class="badge">SOLANA DEVNET · TEST ASSETS ONLY</span><h1>Your corner.<br><span class="brand">Your XGC.</span></h1><p>XGC Dev Token Lab — connect Solflare, choose your tokens, and test the purchase flow.</p><a href="https://discord.gg/Xieon" target="_blank" rel="noopener noreferrer">Xieon's Gaming Corner ↗</a></header>
 <section class="notice">Development demo only. XGC and devnet SOL have no monetary value. Set Solflare to Devnet before signing. Never enter a seed phrase or private key on this website.</section>
