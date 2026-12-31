@@ -74,7 +74,7 @@ Read-only refresh runs on load, after transactions, or when Refresh is clicked; 
 
 ## Hosting policy
 
-Keep this a clearly labeled devnet demonstration. GitHub Pages restricts sites primarily directed at commercial transactions. Move to hosting whose terms permit your production use before real-money sales. A mainnet launch is a separate deployment and review, not merely a frontend switch.
+**THIS IS A ``DEVNET`` DEM. GitHub Pages restricts sites primarily directed at commercial transactions. Will move hosting before ``mainnet`` deployment  whose terms permit your production use before real-money sales. A mainnet launch is a separate deployment and review, not merely a frontend switch.
 
 ## Files,
 
