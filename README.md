@@ -1,5 +1,9 @@
 # XGC Solana Development
 
+## OFFICIAL SUPPORT SERVER: 
+[![Discord Widget](https://discord.com/api/guilds/829181609156411463/widget.png?style=banner2)](https://discord.gg/Xieon)
+
+
 Devnet demonstration frontend for the existing XGC Dev Token sale. No new mint or Rust deployment is required. This repository is a WEBSITE, not an Anchor workspace. It does not contain wallet secrets or replace your deployed program.
 
 ## Publish on GitHub Pages
